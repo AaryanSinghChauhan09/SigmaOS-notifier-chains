@@ -1,6 +1,6 @@
 ---
 name: sigmaos-notifier-chains-maintenance
-description: Maintain SigmaOS-notifier-chains (system): notifier chains component
+description: "Maintain SigmaOS-notifier-chains (system): notifier chains component"
 ---
 
 # SigmaOS-notifier-chains Maintenance & Parity Skill
