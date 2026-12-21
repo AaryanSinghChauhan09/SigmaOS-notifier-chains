@@ -3,7 +3,7 @@ name = "SigmaOS-notifier-chains"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "notifier chains component"
+description = "notifier-chains — notification routing engine plus backend dispatch"
 upstream = []
 
 [contract]
