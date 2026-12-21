@@ -7,7 +7,7 @@ description = "notifier-chains — notification routing engine plus backend disp
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-notifier-chains"]
 depends_on = []
 
 [maturity]
