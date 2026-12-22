@@ -4,7 +4,7 @@ notifier chains component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-notifier-chains`
 - **Maturity:** Implemented
 - **Language:** rust
 
