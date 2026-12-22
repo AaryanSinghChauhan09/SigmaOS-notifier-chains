@@ -1,6 +1,6 @@
 # SigmaOS-notifier-chains
 
-- **Description:** notifier chains component
+- **Description:** notifier-chains — notification routing engine plus backend dispatch
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~503 non-empty LOC
 - **Tests:** `tests/` present
