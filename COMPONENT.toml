@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "notifier-chains — notification routing engine plus backend dispatch"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
