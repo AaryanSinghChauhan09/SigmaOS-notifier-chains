@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** notifier-chains — notification routing engine plus backend dispatch
+- **Description:** Notification routing engine plus backend dispatch
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-notifier-chains` · Version `0.1.0` · Kind `kernel_subsystem` · Category `Kernel`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
